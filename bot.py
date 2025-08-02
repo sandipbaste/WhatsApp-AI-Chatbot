@@ -3,13 +3,18 @@ import time
 import pyperclip
 import google.generativeai as genai
 import re
+from dotenv import load_dotenv
+import os
 
-genai.configure(api_key="AIzaSyChNu9BetHmFdGJyY_-RG3fW_h2usdO5zU")
+load_dotenv()
+api_key = os.getenv("GEMINI_API_KEY")
+
+genai.configure(api_key=api_key)
 
 model = genai.GenerativeModel("gemini-1.5-flash")  
 
 
-def is_last_message_from_sender(chat_log, sender_name="Aditya"):
+def is_last_message_from_sender(chat_log, sender_name="Mummy"):
     
     messages = chat_log.strip().split("/2025] ")[-1]
     if sender_name in messages:
