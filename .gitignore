@@ -1,0 +1,41 @@
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.swp
+*.tmp
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+
+# PyCharm
+.idea/
